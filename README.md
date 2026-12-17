@@ -1,5 +1,15 @@
 # M_WarmUp
 
+<!-- M-DISTRIBUTION:BEGIN -->
+## M_STORE distribution
+
+**Status checked on 2026-12-17:** Version **1.12.14** is present in the central catalog (ID `warmup`), with shared runtime `idrive7-renderd` 2.1.19.
+
+[Current catalog](https://github.com/nunovelasco-creator/M_STORE/blob/main/catalog.json) · [Sync status](https://github.com/nunovelasco-creator/M_STORE/blob/main/status.json) · [Integration policy](https://github.com/nunovelasco-creator/M_STORE/blob/main/UPSTREAM_POLICY.md)
+
+The live catalog takes precedence over this dated snapshot. Catalog inclusion does not establish physical MGU validation.
+<!-- M-DISTRIBUTION:END -->
+
 <!-- M-DOCS:BEGIN -->
 ## Current status
 
@@ -56,11 +66,11 @@
 
 ![M_WarmUp](branding/icon.png)
 
-Adaptação de [Warm-Up](https://github.com/cauliflowermossgrape/idrive7-apps/tree/24afb6465027f4b4cb342251ae7ae306c8643086/apps/warmup), licença MIT. Versão inicial M 1.12.14, baseada no original 1.12.13. Apenas nome, ícone e versão de distribuição foram adaptados; JavaScript original preservado. ID de instalação: warmup. Não instalar simultaneamente com a aplicação original.
+Adaptation of [Warm-Up](https://github.com/cauliflowermossgrape/idrive7-apps/tree/24afb6465027f4b4cb342251ae7ae306c8643086/apps/warmup), MIT license. Initial M version 1.12.14, based on original 1.12.13. Only the name, icon and distribution version were adapted; original JavaScript preserved. Installation ID: `warmup`. Do not install alongside the original app.
 
-- Temperaturas de óleo, líquido de refrigeração e caixa; estimativa de aquecimento, recomendação de RPM, arrefecimento do turbo, arranques a frio e comparação de viagens.
-- Requisito original idrive7-renderd 2.1.15; o catálogo M_STORE exige o runtime partilhado 2.1.19 como baseline conservadora.
-- Integração automática a cada 12 horas: snapshots compatíveis, testes originais, validação do pacote e SHA256; conflitos bloqueiam publicação.
-- Validação física no MGU pendente; testar com o veículo parado.
+- Oil, coolant and gearbox temperatures; warm-up estimates, RPM recommendations, turbo cool-down, cold starts and trip comparisons.
+- Original requirement: idrive7-renderd 2.1.15; M_STORE uses shared runtime 2.1.19 as a conservative baseline.
+- Automatic integration checks every 12 hours: compatible snapshots, original tests, package and SHA-256 verification; conflicts block publication.
+- Physical MGU validation pending; test with the vehicle stationary.
 
-[Instalação M_STORE](https://github.com/nunovelasco-creator/M_STORE) · [Política upstream](https://github.com/nunovelasco-creator/M_STORE/blob/main/UPSTREAM_POLICY.md)
+[M_STORE installation](https://github.com/nunovelasco-creator/M_STORE) · [Upstream policy](https://github.com/nunovelasco-creator/M_STORE/blob/main/UPSTREAM_POLICY.md)
