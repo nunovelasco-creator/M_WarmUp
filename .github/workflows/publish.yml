@@ -1,0 +1,133 @@
+name: M_WarmUp - automatic upstream integration and publish
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['apps/warmup/**', 'branding/**', 'scripts/**', '.github/workflows/publish.yml']
+  schedule:
+    - cron: '43 6,18 * * *'
+permissions:
+  contents: read
+concurrency:
+  group: m-warmup-publish
+  cancel-in-progress: false
+jobs:
+  qualify:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    outputs:
+      ready: ${{ steps.plan.outputs.ready }}
+      version: ${{ steps.plan.outputs.version }}
+      source: ${{ steps.plan.outputs.source }}
+      base: ${{ steps.plan.outputs.base }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify source and integrate compatible snapshot
+        id: plan
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git clone --quiet --filter=blob:none --branch main https://github.com/cauliflowermossgrape/idrive7-apps.git .upstream
+          python scripts/qualify.py
+      - name: Original regressions and SDK-free build
+        if: steps.plan.outputs.ready == 'true'
+        run: |
+          set -euo pipefail
+          for f in apps/warmup/*.js; do node --check "$f"; done
+          python scripts/prepare_build.py .upstream
+          cd .upstream
+          node kit/tools/test_warmup.js
+          node kit/tools/test_coldstarts.js
+          python kit/tools/build.py --store-no-sdk warmup
+      - name: Verify package and candidate
+        if: steps.plan.outputs.ready == 'true'
+        run: |
+          python scripts/package.py
+          git diff --cached --binary -- apps/warmup upstream-sync-state.json > release/candidate.patch
+      - uses: actions/upload-artifact@v4
+        if: steps.plan.outputs.ready == 'true'
+        with:
+          name: qualified-warmup
+          path: release/
+          if-no-files-found: error
+          retention-days: 7
+  publish:
+    needs: qualify
+    if: needs.qualify.outputs.ready == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+      VERSION: ${{ needs.qualify.outputs.version }}
+      SOURCE_SHA: ${{ needs.qualify.outputs.source }}
+      BASE_SHA: ${{ needs.qualify.outputs.base }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/download-artifact@v4
+        with:
+          name: qualified-warmup
+          path: release
+      - name: Check candidate, preserve icon, publish and register source
+        run: |
+          set -euo pipefail
+          git merge-base --is-ancestor "$BASE_SHA" HEAD
+          git diff --quiet "$BASE_SHA" HEAD -- . ':(exclude)README.md' ':(exclude)docs/upstream/**'
+          if [ -s release/candidate.patch ]; then git apply --index release/candidate.patch; fi
+          python3 - <<'PY'
+          import hashlib,json,os,re,subprocess,tarfile
+          from pathlib import Path
+          v=os.environ['VERSION']; assert re.fullmatch(r'\d+\.\d+\.\d+',v)
+          for k in ('SOURCE_SHA','BASE_SHA'): assert re.fullmatch(r'[a-f0-9]{40}',os.environ[k])
+          paths=subprocess.check_output(['git','diff','--cached','--name-only'],text=True).splitlines()
+          assert all(p=='upstream-sync-state.json' or re.fullmatch(r'apps/warmup/[^/]+\.(js|json)',p) for p in paths)
+          state=json.loads(Path('upstream-sync-state.json').read_text())
+          assert state['commit']==os.environ['SOURCE_SHA'] and state['version']==v
+          e=json.loads(Path('release/catalog.json').read_text())['components']
+          assert len(e)==1
+          e=e[0]; assert e['id']=='warmup' and e['title']=='M_WarmUp' and e['version']==v and e['requires']=={'idrive7-renderd':'2.1.19'}
+          p=Path('release')/f'warmup@{v}.tgz'; i=Path('release/warmup.png')
+          sha=lambda f:hashlib.sha256(f.read_bytes()).hexdigest()
+          assert e['artifact']['sha256']==sha(p) and e['artifact']['size']==p.stat().st_size and e['artifact']['name']==p.name
+          assert e['iconSha256']==sha(i)==sha(Path('branding/icon.png'))=='0193420c25ce78af43f0263c52b0614374b2f32b23413a373073d542a19567af'
+          url=f"https://github.com/{os.environ['GITHUB_REPOSITORY']}/releases/download/v{v}/"
+          assert e['artifact']['url']==url+'warmup%40'+v+'.tgz' and e['icon']==url+'warmup.png'
+          with tarfile.open(p) as t:
+              assert not any('oap-sdk' in n for n in t.getnames())
+              assert t.extractfile('package/rhmiData/variantGroups/Common/images/warmup_icon.png').read()==i.read_bytes()
+              m=json.load(t.extractfile('package/package.json')); assert m['name']=='warmup' and m['version']==v
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --cached --quiet; then git commit -m "Qualify upstream $SOURCE_SHA as M_WarmUp $VERSION"; git push origin HEAD:main; fi
+          tag="v$VERSION"
+          if ! gh release view "$tag" >/dev/null 2>&1; then
+            gh release create "$tag" "release/warmup@$VERSION.tgz" release/warmup.png --target "$(git rev-parse HEAD)" --title "M_WarmUp $VERSION" --notes "Upstream $SOURCE_SHA. Original tests and SDK-free package validated. Physical MGU test pending." --latest=false
+          fi
+          python3 - <<'PY'
+          import json,os,subprocess
+          from pathlib import Path
+          e=json.loads(Path('release/catalog.json').read_text())['components'][0]
+          a=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/releases/tags/v'+os.environ['VERSION']]))['assets']
+          by={x['name']:x for x in a}
+          assert by[e['artifact']['name']]['digest']=='sha256:'+e['artifact']['sha256']
+          assert by['warmup.png']['digest']=='sha256:'+e['iconSha256']
+          PY
+          if gh release view catalog >/dev/null 2>&1; then
+            gh release upload catalog release/catalog.json --clobber
+          else
+            gh release create catalog release/catalog.json --target "$(git rev-parse HEAD)" --title "M_WarmUp catalog" --latest=false
+          fi
