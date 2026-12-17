@@ -102,7 +102,7 @@ jobs:
           p=Path('release')/f'warmup@{v}.tgz'; i=Path('release/warmup.png')
           sha=lambda f:hashlib.sha256(f.read_bytes()).hexdigest()
           assert e['artifact']['sha256']==sha(p) and e['artifact']['size']==p.stat().st_size and e['artifact']['name']==p.name
-          assert e['iconSha256']==sha(i)==sha(Path('branding/icon.png'))=='0193420c25ce78af43f0263c52b0614374b2f32b23413a373073d542a19567af'
+          assert e['iconSha256']==sha(i)==sha(Path('branding/icon.png'))=='6edfed2f76e5e3c06e0c58341772ae31fa28a90c6e94795e520c5e146425236b'
           url=f"https://github.com/{os.environ['GITHUB_REPOSITORY']}/releases/download/v{v}/"
           assert e['artifact']['url']==url+'warmup%40'+v+'.tgz' and e['icon']==url+'warmup.png'
           with tarfile.open(p) as t:
