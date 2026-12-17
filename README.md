@@ -15,7 +15,7 @@ The live catalog takes precedence over this dated snapshot. Catalog inclusion do
 
 > Automatically generated from source, releases and catalog. This does not imply physical MGU validation. The descriptive sections below preserve project history.
 
-- **Latest change on main:** [9d43299f](https://github.com/nunovelasco-creator/M_WarmUp/commit/9d43299f475527555b6fbb612a68c1d8d231899f) — 2026-12-17
+- **Latest change on main:** [22103892](https://github.com/nunovelasco-creator/M_WarmUp/commit/22103892240bea226077a4b538f630ca3566b3ea) — 2026-12-17
 - **Code and history:** [Commits](https://github.com/nunovelasco-creator/M_WarmUp/commits/main) · [Releases](https://github.com/nunovelasco-creator/M_WarmUp/releases) · [Tests / Actions](https://github.com/nunovelasco-creator/M_WarmUp/actions)
 - **Recorded upstream baseline:** [24afb646](https://github.com/cauliflowermossgrape/idrive7-apps/commit/24afb6465027f4b4cb342251ae7ae306c8643086)
 
@@ -33,6 +33,8 @@ The live catalog takes precedence over this dated snapshot. Catalog inclusion do
 
 ### Recent changes
 
+- [22103892](https://github.com/nunovelasco-creator/M_WarmUp/commit/22103892240bea226077a4b538f630ca3566b3ea) · 2026-12-17 — docs: complete English-only README translation
+- [4937c384](https://github.com/nunovelasco-creator/M_WarmUp/commit/4937c384b4fa71b7b094ebf7b909c370e876fa06) · 2026-12-17 — docs: mirror original application documentation
 - [9d43299f](https://github.com/nunovelasco-creator/M_WarmUp/commit/9d43299f475527555b6fbb612a68c1d8d231899f) · 2026-12-17 — docs: keep generated English strings safe in Python templates
 - [6113f203](https://github.com/nunovelasco-creator/M_WarmUp/commit/6113f203d271120dd3e61fd29926313738deb302) · 2026-12-17 — docs: use English-only README content and templates
 - [885b3d5c](https://github.com/nunovelasco-creator/M_WarmUp/commit/885b3d5cf59580de4ccc6a82d4ece63812765c7a) · 2026-12-17 — docs: use English-only README content and templates
