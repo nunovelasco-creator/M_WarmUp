@@ -1,28 +1,30 @@
 # M_WarmUp
 
 <!-- M-DOCS:BEGIN -->
-## Estado atual / Current status
+## Current status
 
-> Secção gerada automaticamente a partir do código, releases e catálogo. Não implica validação física no MGU. As secções descritivas abaixo mantêm o histórico do projeto.
+> Automatically generated from source, releases and catalog. This does not imply physical MGU validation. The descriptive sections below preserve project history.
 
-- **Última alteração na main:** [6cc67603](https://github.com/nunovelasco-creator/M_WarmUp/commit/6cc676036f58ebc95b880d91f810968baa1dc981) — 2026-12-17
-- **Código e histórico:** [Commits](https://github.com/nunovelasco-creator/M_WarmUp/commits/main) · [Releases](https://github.com/nunovelasco-creator/M_WarmUp/releases) · [Testes / Actions](https://github.com/nunovelasco-creator/M_WarmUp/actions)
-- **Base upstream registada:** [24afb646](https://github.com/cauliflowermossgrape/idrive7-apps/commit/24afb6465027f4b4cb342251ae7ae306c8643086)
+- **Latest change on main:** [6113f203](https://github.com/nunovelasco-creator/M_WarmUp/commit/6113f203d271120dd3e61fd29926313738deb302) — 2026-12-17
+- **Code and history:** [Commits](https://github.com/nunovelasco-creator/M_WarmUp/commits/main) · [Releases](https://github.com/nunovelasco-creator/M_WarmUp/releases) · [Tests / Actions](https://github.com/nunovelasco-creator/M_WarmUp/actions)
+- **Recorded upstream baseline:** [24afb646](https://github.com/cauliflowermossgrape/idrive7-apps/commit/24afb6465027f4b4cb342251ae7ae306c8643086)
 
-### Versões no código / Source versions
+### Source versions
 
-| Componente | Versão | Fonte |
+| Component | Version | Source |
 |---|---|---|
-| M&#95;WarmUp | 1.12.14 | [Manifesto](https://github.com/nunovelasco-creator/M_WarmUp/blob/main/apps/warmup/app.json) |
+| M&#95;WarmUp | 1.12.14 | [Manifest](https://github.com/nunovelasco-creator/M_WarmUp/blob/main/apps/warmup/app.json) |
 
-### Publicações recentes / Recent releases
+### Recent releases
 
 - [v1.12.14](https://github.com/nunovelasco-creator/M_WarmUp/releases/tag/v1.12.14) — 2026-12-17
-- [Catálogo de instalação](https://github.com/nunovelasco-creator/M_WarmUp/releases/tag/catalog)
-- [Consultar versões efetivamente disponíveis na M_STORE](https://github.com/nunovelasco-creator/M_STORE#estado-atual--current-status)
+- [Installation catalog](https://github.com/nunovelasco-creator/M_WarmUp/releases/tag/catalog)
+- [See versions actually available in M_STORE](https://github.com/nunovelasco-creator/M_STORE#current-status)
 
-### Histórico recente / Recent changes
+### Recent changes
 
+- [6113f203](https://github.com/nunovelasco-creator/M_WarmUp/commit/6113f203d271120dd3e61fd29926313738deb302) · 2026-12-17 — docs: use English-only README content and templates
+- [885b3d5c](https://github.com/nunovelasco-creator/M_WarmUp/commit/885b3d5cf59580de4ccc6a82d4ece63812765c7a) · 2026-12-17 — docs: use English-only README content and templates
 - [6cc67603](https://github.com/nunovelasco-creator/M_WarmUp/commit/6cc676036f58ebc95b880d91f810968baa1dc981) · 2026-12-17 — docs: mirror original application documentation
 - [674ac0b4](https://github.com/nunovelasco-creator/M_WarmUp/commit/674ac0b4384af64dfc74757c0b0ee29405850deb) · 2026-12-17 — Import exact Warm-Up baseline with approved M icon and automated SDK-free release
 - [4e947b80](https://github.com/nunovelasco-creator/M_WarmUp/commit/4e947b80852d7a3a7b214f8489119294bc389c3a) · 2026-12-17 — Initial commit
