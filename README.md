@@ -5,7 +5,7 @@
 
 > Automatically generated from source, releases and catalog. This does not imply physical MGU validation. The descriptive sections below preserve project history.
 
-- **Latest change on main:** [6113f203](https://github.com/nunovelasco-creator/M_WarmUp/commit/6113f203d271120dd3e61fd29926313738deb302) — 2026-12-17
+- **Latest change on main:** [9d43299f](https://github.com/nunovelasco-creator/M_WarmUp/commit/9d43299f475527555b6fbb612a68c1d8d231899f) — 2026-12-17
 - **Code and history:** [Commits](https://github.com/nunovelasco-creator/M_WarmUp/commits/main) · [Releases](https://github.com/nunovelasco-creator/M_WarmUp/releases) · [Tests / Actions](https://github.com/nunovelasco-creator/M_WarmUp/actions)
 - **Recorded upstream baseline:** [24afb646](https://github.com/cauliflowermossgrape/idrive7-apps/commit/24afb6465027f4b4cb342251ae7ae306c8643086)
 
@@ -23,6 +23,7 @@
 
 ### Recent changes
 
+- [9d43299f](https://github.com/nunovelasco-creator/M_WarmUp/commit/9d43299f475527555b6fbb612a68c1d8d231899f) · 2026-12-17 — docs: keep generated English strings safe in Python templates
 - [6113f203](https://github.com/nunovelasco-creator/M_WarmUp/commit/6113f203d271120dd3e61fd29926313738deb302) · 2026-12-17 — docs: use English-only README content and templates
 - [885b3d5c](https://github.com/nunovelasco-creator/M_WarmUp/commit/885b3d5cf59580de4ccc6a82d4ece63812765c7a) · 2026-12-17 — docs: use English-only README content and templates
 - [6cc67603](https://github.com/nunovelasco-creator/M_WarmUp/commit/6cc676036f58ebc95b880d91f810968baa1dc981) · 2026-12-17 — docs: mirror original application documentation
