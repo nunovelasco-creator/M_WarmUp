@@ -15,7 +15,7 @@ The live catalog takes precedence over this dated snapshot. Catalog inclusion do
 
 > Automatically generated from source, releases and catalog. This does not imply physical MGU validation. The descriptive sections below preserve project history.
 
-- **Latest change on main:** [22103892](https://github.com/nunovelasco-creator/M_WarmUp/commit/22103892240bea226077a4b538f630ca3566b3ea) — 2026-12-17
+- **Latest change on main:** [ecef51e3](https://github.com/nunovelasco-creator/M_WarmUp/commit/ecef51e3bae16f0dce4f31e1bca29680ea9e5784) — 2026-12-17
 - **Code and history:** [Commits](https://github.com/nunovelasco-creator/M_WarmUp/commits/main) · [Releases](https://github.com/nunovelasco-creator/M_WarmUp/releases) · [Tests / Actions](https://github.com/nunovelasco-creator/M_WarmUp/actions)
 - **Recorded upstream baseline:** [24afb646](https://github.com/cauliflowermossgrape/idrive7-apps/commit/24afb6465027f4b4cb342251ae7ae306c8643086)
 
@@ -23,7 +23,7 @@ The live catalog takes precedence over this dated snapshot. Catalog inclusion do
 
 | Component | Version | Source |
 |---|---|---|
-| M&#95;WarmUp | 1.12.14 | [Manifest](https://github.com/nunovelasco-creator/M_WarmUp/blob/main/apps/warmup/app.json) |
+| M&#95;WarmUp | 1.12.15 | [Manifest](https://github.com/nunovelasco-creator/M_WarmUp/blob/main/apps/warmup/app.json) |
 
 ### Recent releases
 
@@ -33,6 +33,7 @@ The live catalog takes precedence over this dated snapshot. Catalog inclusion do
 
 ### Recent changes
 
+- [ecef51e3](https://github.com/nunovelasco-creator/M_WarmUp/commit/ecef51e3bae16f0dce4f31e1bca29680ea9e5784) · 2026-12-17 — Apply user-approved premium M&#95;WarmUp launcher icon &#40;1.12.15&#41;
 - [22103892](https://github.com/nunovelasco-creator/M_WarmUp/commit/22103892240bea226077a4b538f630ca3566b3ea) · 2026-12-17 — docs: complete English-only README translation
 - [4937c384](https://github.com/nunovelasco-creator/M_WarmUp/commit/4937c384b4fa71b7b094ebf7b909c370e876fa06) · 2026-12-17 — docs: mirror original application documentation
 - [9d43299f](https://github.com/nunovelasco-creator/M_WarmUp/commit/9d43299f475527555b6fbb612a68c1d8d231899f) · 2026-12-17 — docs: keep generated English strings safe in Python templates
@@ -40,7 +41,6 @@ The live catalog takes precedence over this dated snapshot. Catalog inclusion do
 - [885b3d5c](https://github.com/nunovelasco-creator/M_WarmUp/commit/885b3d5cf59580de4ccc6a82d4ece63812765c7a) · 2026-12-17 — docs: use English-only README content and templates
 - [6cc67603](https://github.com/nunovelasco-creator/M_WarmUp/commit/6cc676036f58ebc95b880d91f810968baa1dc981) · 2026-12-17 — docs: mirror original application documentation
 - [674ac0b4](https://github.com/nunovelasco-creator/M_WarmUp/commit/674ac0b4384af64dfc74757c0b0ee29405850deb) · 2026-12-17 — Import exact Warm-Up baseline with approved M icon and automated SDK-free release
-- [4e947b80](https://github.com/nunovelasco-creator/M_WarmUp/commit/4e947b80852d7a3a7b214f8489119294bc389c3a) · 2026-12-17 — Initial commit
 
 <!-- M-DOCS:END -->
 
