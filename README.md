@@ -1,5 +1,26 @@
 # M_WarmUp
 
+<!-- M-UPSTREAM-DOCS:BEGIN -->
+## M_WarmUp — adaptação do projeto original
+
+**Origem:** [cauliflowermossgrape/idrive7-apps](https://github.com/cauliflowermossgrape/idrive7-apps) · [base aceite 24afb6465027](https://github.com/cauliflowermossgrape/idrive7-apps/commit/24afb6465027f4b4cb342251ae7ae306c8643086)
+
+**Alterações específicas da nossa aplicação:** Nome, ícone e versão de distribuição próprios. Código JavaScript original intacto.
+
+**Instalação da versão M:** [M_STORE](https://github.com/nunovelasco-creator/M_STORE#estado-atual--current-status). Não instalar simultaneamente a versão original com o mesmo ID.
+
+### Descrição e imagens do autor original
+
+> As imagens e instruções originais documentam o upstream; não são garantia de que o layout M ou a validação física sejam idênticos.
+
+- **Warm-Up** — Oil and coolant gauges and a warm-up calculator: minutes and clock time until oil and coolant reach working temperature, from the measured warm-up rate (typical rates until enough is measured, "engine off" when a hybrid drives electric), projected on a temperature trend graph. A safe rev limit that rises with oil temperature (from the cold limit to the redline; both on Auto follow the *Engine* setting: diesel 3000 to 5000 rpm, petrol 3500 to 7000), and a turbo cool-down countdown after hard driving (high rpm or high power: 30 s to 3 min of gentle driving, depending on how long you drove hard).
+
+![Original warmup screenshot](https://raw.githubusercontent.com/cauliflowermossgrape/idrive7-apps/24afb6465027f4b4cb342251ae7ae306c8643086/docs/media/warmup.gif)
+
+[Documentação e instruções originais completas](docs/upstream/README.md) · [Licença original](docs/upstream/LICENSE.original)
+
+<!-- M-UPSTREAM-DOCS:END -->
+
 ![M_WarmUp](branding/icon.png)
 
 Adaptação de [Warm-Up](https://github.com/cauliflowermossgrape/idrive7-apps/tree/24afb6465027f4b4cb342251ae7ae306c8643086/apps/warmup), licença MIT. Versão inicial M 1.12.14, baseada no original 1.12.13. Apenas nome, ícone e versão de distribuição foram adaptados; JavaScript original preservado. ID de instalação: warmup. Não instalar simultaneamente com a aplicação original.
