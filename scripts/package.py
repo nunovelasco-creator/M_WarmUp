@@ -9,7 +9,7 @@ pkg=out/f'warmup@{v}.tgz'; icon=out/'warmup.png'
 shutil.copyfile(Path('.upstream/dist')/pkg.name,pkg)
 shutil.copyfile('branding/icon.png',icon)
 sha=lambda p: hashlib.sha256(p.read_bytes()).hexdigest()
-assert sha(icon)=='6edfed2f76e5e3c06e0c58341772ae31fa28a90c6e94795e520c5e146425236b'
+assert sha(icon)=='e4c885491b538df15d6be9dfc75bcb459052e1b8fc2d0bb6e74c2084cec2f194'
 with tarfile.open(pkg,'r:gz') as t:
     names=t.getnames()
     assert not any('oap-sdk' in n for n in names)
