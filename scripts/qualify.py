@@ -32,7 +32,7 @@ git('merge-base','--is-ancestor',old,'origin/main')
 head=old if os.getenv('GITHUB_EVENT_NAME')=='push' else git('rev-parse','origin/main').decode().strip()
 before=paths(old); after=paths(head)
 icon=Path('branding/icon.png').read_bytes()
-assert hashlib.sha256(icon).hexdigest()=='6edfed2f76e5e3c06e0c58341772ae31fa28a90c6e94795e520c5e146425236b'
+assert hashlib.sha256(icon).hexdigest()=='e4c885491b538df15d6be9dfc75bcb459052e1b8fc2d0bb6e74c2084cec2f194'
 assert (app/'icon.png').read_bytes()==icon
 assert set(str(p) for p in app.iterdir())==set(before)
 assert json.loads((app/'app.json').read_text())==brand(spec(old),s['version'])
