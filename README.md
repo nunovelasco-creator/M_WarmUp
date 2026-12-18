@@ -1,13 +1,24 @@
 # M_WarmUp
 
+<!-- M-PROJECT-UPDATE:BEGIN -->
+<img src="apps/warmup/icon.png" alt="M_WarmUp launcher icon" width="144" />
+
+## Latest project update — 2026-12-18
+
+The original Warm-Up functionality is preserved. The approved HD artwork was qualified as source package 1.12.16; central version 1.12.17 uses the native-size launcher.
+
+[Approved HD icon master](https://github.com/nunovelasco-creator/M_STORE/blob/main/branding/hd-352/M_WarmUp.png) · [Source history](https://github.com/nunovelasco-creator/M_WarmUp/commits/main) · [Releases](https://github.com/nunovelasco-creator/M_WarmUp/releases)
+<!-- M-PROJECT-UPDATE:END -->
+
+
 <!-- M-DISTRIBUTION:BEGIN -->
 ## M_STORE distribution
 
-**Status checked on 2026-12-17:** Version **1.12.14** is present in the central catalog (ID `warmup`), with shared runtime `idrive7-renderd` 2.1.19.
+**Status checked on 2026-12-18:** **M_WarmUp 1.12.17** is present in the central catalog (installation ID `warmup`). Available in catalog. The central package version may differ from the source release; catalog inclusion does not itself establish physical validation.
 
 [Current catalog](https://github.com/nunovelasco-creator/M_STORE/blob/main/catalog.json) · [Sync status](https://github.com/nunovelasco-creator/M_STORE/blob/main/status.json) · [Integration policy](https://github.com/nunovelasco-creator/M_STORE/blob/main/UPSTREAM_POLICY.md)
 
-The live catalog takes precedence over this dated snapshot. Catalog inclusion does not establish physical MGU validation.
+The live catalog takes precedence over this dated snapshot.
 <!-- M-DISTRIBUTION:END -->
 
 <!-- M-DOCS:BEGIN -->
