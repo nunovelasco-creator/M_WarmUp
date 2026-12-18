@@ -15,7 +15,7 @@ The live catalog takes precedence over this dated snapshot. Catalog inclusion do
 
 > Automatically generated from source, releases and catalog. This does not imply physical MGU validation. The descriptive sections below preserve project history.
 
-- **Latest change on main:** [09df03b0](https://github.com/nunovelasco-creator/M_WarmUp/commit/09df03b0a44081581ceb916a438252aac10a7866) — 2026-12-17
+- **Latest change on main:** [e1df9e65](https://github.com/nunovelasco-creator/M_WarmUp/commit/e1df9e65568c85c0f9658189a91d567711fcb712) — 2026-12-18
 - **Code and history:** [Commits](https://github.com/nunovelasco-creator/M_WarmUp/commits/main) · [Releases](https://github.com/nunovelasco-creator/M_WarmUp/releases) · [Tests / Actions](https://github.com/nunovelasco-creator/M_WarmUp/actions)
 - **Recorded upstream baseline:** [24afb646](https://github.com/cauliflowermossgrape/idrive7-apps/commit/24afb6465027f4b4cb342251ae7ae306c8643086)
 
@@ -35,6 +35,7 @@ The live catalog takes precedence over this dated snapshot. Catalog inclusion do
 
 ### Recent changes
 
+- [e1df9e65](https://github.com/nunovelasco-creator/M_WarmUp/commit/e1df9e65568c85c0f9658189a91d567711fcb712) · 2026-12-18 — docs: mirror original application documentation
 - [09df03b0](https://github.com/nunovelasco-creator/M_WarmUp/commit/09df03b0a44081581ceb916a438252aac10a7866) · 2026-12-17 — docs: mirror original application documentation
 - [a142f2a9](https://github.com/nunovelasco-creator/M_WarmUp/commit/a142f2a97e6ff8f87d2ceb5ca65e7587851e76b6) · 2026-12-17 — Qualify approved HD icon as new immutable 1.12.16 package
 - [899dcf32](https://github.com/nunovelasco-creator/M_WarmUp/commit/899dcf32ad29afad87c89193e382a410dac16d14) · 2026-12-17 — Preserve HD icon integrity in packaging and qualification
@@ -42,7 +43,6 @@ The live catalog takes precedence over this dated snapshot. Catalog inclusion do
 - [0ef57348](https://github.com/nunovelasco-creator/M_WarmUp/commit/0ef573488c6bbd65c8574a10a88ec4c6d4e9f2e8) · 2026-12-17 — docs: mirror original application documentation
 - [ecef51e3](https://github.com/nunovelasco-creator/M_WarmUp/commit/ecef51e3bae16f0dce4f31e1bca29680ea9e5784) · 2026-12-17 — Apply user-approved premium M&#95;WarmUp launcher icon &#40;1.12.15&#41;
 - [22103892](https://github.com/nunovelasco-creator/M_WarmUp/commit/22103892240bea226077a4b538f630ca3566b3ea) · 2026-12-17 — docs: complete English-only README translation
-- [4937c384](https://github.com/nunovelasco-creator/M_WarmUp/commit/4937c384b4fa71b7b094ebf7b909c370e876fa06) · 2026-12-17 — docs: mirror original application documentation
 
 <!-- M-DOCS:END -->
 
